@@ -1,0 +1,2 @@
+# Keep binary distribution packages in GitHub Releases, not Git history
+*.unitypackage
