@@ -27,18 +27,18 @@ VRChat の **Native Face Tracking（標準フェイストラッキング）** �
 
 ### Step 1. 本アドオンをダウンロードする
 1. このページの右側にある **[Releases](https://github.com/Mao-yakisugi/Sesenola_MA_NativeFT_v1.0/releases)** を開きます。
-2. 最新リリースの **Assets** から `Sesenola_MA_NativeFT_v1.0.unitypackage` をダウンロードします。
+2. 最新リリースの **Assets** から `Sesenola_MA_NativeFT_v1.0.0.unitypackage` をダウンロードします。
 
 ### Step 2. プロジェクトの準備をする
 1. VCC または ALCOM で、セセノラ用の Unity プロジェクトを開きます（導入前にプロジェクトのバックアップを取っておくと安心です）。
 2. 上記の **VRChat SDK - Avatars (`3.10.6` 以上)**・**Modular Avatar (`1.20.0` 以上)**・**BlendShare (`1.0.3` 以上)**・**セセノラ本体** が入っていることを確認します。
 
 ### Step 3. パッケージをインポートする
-1. ダウンロードした `Sesenola_MA_NativeFT_v1.0.unitypackage` を Unity の Project ウィンドウへドラッグ＆ドロップ（またはダブルクリック）してインポートします。
-2. `Assets/Sesenola_NativeFT/` フォルダが作成されます。
+1. ダウンロードした `Sesenola_MA_NativeFT_v1.0.0.unitypackage` を Unity の Project ウィンドウへドラッグ＆ドロップ（またはダブルクリック）してインポートします。
+2. `Assets/Sesenola_MA_NativeFT_v1.0.0/` フォルダが作成されます。
 
 ### Step 4. BlendShare でフェイストラッキング用 FBX を生成する
-1. Unity の Project ウィンドウで `Assets/Sesenola_NativeFT/BlendShare/Sesenola_FT_BlendShapes.asset` をクリックして選択します。
+1. Unity の Project ウィンドウで `Assets/Sesenola_MA_NativeFT_v1.0.0/BlendShare/Sesenola_FT_BlendShapes.asset` をクリックして選択します。
 2. Inspector 上で、元のアバター FBX に `Assets/Sesenola/FBX/Sesenola.fbx` が入っていることを確認します。
 3. Inspector の **「新しい FBX としてシェイプキーを適用（Apply BlendShapes as new FBX）」** ボタンをクリックします。
    - 元の `Sesenola.fbx` を直接上書きせず、73 種の `FT_` シェイプキーが追加された新しい FBX が出力されます。
@@ -47,7 +47,7 @@ VRChat の **Native Face Tracking（標準フェイストラッキング）** �
 ### Step 5. アバターの Body メッシュを差し替えて Prefab を置く
 1. シーン（Hierarchy）に配置したセセノラの配下にある **`Body`** を選択します。
 2. Inspector の **Skinned Mesh Renderer** → **Mesh** に、Step 4 で生成した新しい FBX の中の **`Body`** をドラッグ＆ドロップして差し替えます。
-3. `Assets/Sesenola_NativeFT/Sesenola_NativeFT.prefab` を、シーン上の **セセノラのルート（直下）** へドラッグ＆ドロップして配置します。
+3. `Assets/Sesenola_MA_NativeFT_v1.0.0/Sesenola_NativeFT.prefab` を、シーン上の **セセノラのルート（直下）** へドラッグ＆ドロップして配置します。
 
 ### Step 6. アップロードして確認する
 1. 通常どおり **VRChat SDK** のコントロールパネルからビルド＆アップロードします。
